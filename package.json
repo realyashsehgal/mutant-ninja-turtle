@@ -1,0 +1,38 @@
+{
+  "name": "lokseva-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp bot for LokSeva - Government schemes information assistant using Baileys",
+  "main": "whatsapp-bot.js",
+  "scripts": {
+    "start": "node whatsapp-bot.js",
+    "dev": "nodemon whatsapp-bot.js",
+    "flask": "python app.py",
+    "web": "python app.py",
+    "bot": "node whatsapp-bot.js",
+    "bot-dev": "nodemon whatsapp-bot.js",
+    "fresh": "rmdir /s /q auth_info_baileys 2>nul & node whatsapp-bot.js",
+    "clear-session": "rmdir /s /q auth_info_baileys 2>nul & echo Session cleared! Run npm start to begin fresh."
+  },
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "baileys",
+    "government",
+    "schemes",
+    "gemini",
+    "india"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.19.0",
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "^6.7.5",
+    "dotenv": "^16.4.5",
+    "pino": "^8.19.0",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
